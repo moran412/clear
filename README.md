@@ -1,3 +1,3 @@
 # Fuck Ads
 
-# Yes,clear fucking annoying ads
+# Get rid of the fucking ads
